@@ -1,0 +1,10 @@
+#!name=Local Device Loopback
+#!desc=Reflect 10.7.0.1 back to this device for SideStore/LiveContainer
+#!loon_version=3.5.3(1007)
+
+[General]
+ipv6-vif = off
+include-tun = 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
